@@ -1,0 +1,28 @@
+{
+  "name": "pcc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/bot.js",
+    "start": "node src/bot.js"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devalimm/personal-command-center-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/devalimm/personal-command-center-bot/issues"
+  },
+  "homepage": "https://github.com/devalimm/personal-command-center-bot#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "grammy": "^1.44.0",
+    "mongoose": "^9.7.2"
+  }
+}
